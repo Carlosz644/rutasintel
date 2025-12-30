@@ -1,0 +1,5 @@
+# Coordenadas del CEDIS o Punto de Partida
+CEDIS_LAT = 21.9113641
+CEDIS_LNG = -102.311276
+
+CEDIS = (CEDIS_LAT, CEDIS_LNG)
